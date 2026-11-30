@@ -1,0 +1,5 @@
+name: garnet-localization
+version: 0.1.0
+crystal: ">= 1.19.1"
+license: MIT
+description: Immutable message catalogs with locale fallback and named substitutions
